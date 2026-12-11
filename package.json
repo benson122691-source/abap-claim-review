@@ -1,0 +1,15 @@
+{
+  "name": "abap-claim-review",
+  "version": "1.0.0",
+  "description": "理賠案件自動審核：用 open-abap 在本機執行的 ABAP OO 專案",
+  "type": "module",
+  "scripts": {
+    "build": "abap_transpile",
+    "test": "abap_transpile && node output/index.mjs",
+    "start": "abap_transpile && node run.mjs"
+  },
+  "devDependencies": {
+    "@abaplint/runtime": "^2.14.45",
+    "@abaplint/transpiler-cli": "^2.14.45"
+  }
+}
